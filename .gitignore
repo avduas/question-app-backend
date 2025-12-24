@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables (NEVER commit these)
+.env
+.env.*
+.env.local
+
+# Node dependencies
+node_modules
+
+# Build output
+dist
+build
+
+# Coverage reports
+coverage
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Cache / temp files
+.cache
+.tmp
+temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
